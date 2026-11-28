@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-11-28T18:16:12.486105+00:00",
+  "generatedAt": "2026-11-28T21:16:24.377755+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -3756,9 +3756,48 @@
           "est": false,
           "why": "merdiven",
           "need": null
+        },
+        {
+          "id": 1642273,
+          "name": "Kyshawn George",
+          "team": "WAS",
+          "opp": "ORL",
+          "pos": "SF",
+          "mk": "PTS",
+          "line": 19.5,
+          "n": 20,
+          "odd": 1.82,
+          "ev": 0.053,
+          "rk": 2,
+          "mu": 22.2,
+          "model": 0.617,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.578,
+          "capturedAt": "2026-11-28T21:16:24.377755+00:00"
         }
       ],
-      "picks": [],
+      "picks": [
+        {
+          "id": 1642273,
+          "name": "Kyshawn George",
+          "team": "WAS",
+          "opp": "ORL",
+          "pos": "SF",
+          "mk": "PTS",
+          "line": 19.5,
+          "n": 20,
+          "odd": 1.82,
+          "ev": 0.053,
+          "rk": 2,
+          "mu": 22.2,
+          "model": 0.617,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.578,
+          "capturedAt": "2026-11-28T21:16:24.377755+00:00"
+        }
+      ],
       "shadow": [
         {
           "id": 1642874,
@@ -3918,6 +3957,42 @@
           "rk": 15,
           "mu": 11.3,
           "model": 0.558,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1642883,
+          "name": "Sion James",
+          "team": "CHA",
+          "opp": "BKN",
+          "pos": "SG",
+          "mk": "AST",
+          "line": 2.5,
+          "n": 3,
+          "odd": 1.42,
+          "ev": -0.063,
+          "rk": 10,
+          "mu": 3.5,
+          "model": 0.682,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1628976,
+          "name": "Wendell Carter Jr.",
+          "team": "ORL",
+          "opp": "WAS",
+          "pos": "C",
+          "mk": "PTS",
+          "line": 11.5,
+          "n": 12,
+          "odd": 1.51,
+          "ev": -0.071,
+          "rk": 14,
+          "mu": 14.5,
+          "model": 0.635,
           "est": false,
           "why": "merdiven",
           "need": null
