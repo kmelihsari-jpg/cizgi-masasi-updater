@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-11-29T14:16:29.396625+00:00",
+  "generatedAt": "2026-11-29T15:16:50.482934+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -4315,6 +4315,25 @@
           "tag": "secim",
           "pm": 0.675,
           "capturedAt": "2026-11-29T14:16:29.396625+00:00"
+        },
+        {
+          "id": 1630245,
+          "name": "Ayo Dosunmu",
+          "team": "MIN",
+          "opp": "SAC",
+          "pos": "SG",
+          "mk": "3PM",
+          "line": 2.5,
+          "n": 3,
+          "odd": 1.87,
+          "ev": 0.059,
+          "rk": 1,
+          "mu": 3.7,
+          "model": 0.683,
+          "est": false,
+          "tag": "deger",
+          "pm": 0.625,
+          "capturedAt": "2026-11-29T15:16:50.482934+00:00"
         }
       ],
       "picks": [
@@ -4393,6 +4412,25 @@
           "tag": "secim",
           "pm": 0.675,
           "capturedAt": "2026-11-29T14:16:29.396625+00:00"
+        },
+        {
+          "id": 1630245,
+          "name": "Ayo Dosunmu",
+          "team": "MIN",
+          "opp": "SAC",
+          "pos": "SG",
+          "mk": "3PM",
+          "line": 2.5,
+          "n": 3,
+          "odd": 1.87,
+          "ev": 0.059,
+          "rk": 1,
+          "mu": 3.7,
+          "model": 0.683,
+          "est": false,
+          "tag": "deger",
+          "pm": 0.625,
+          "capturedAt": "2026-11-29T15:16:50.482934+00:00"
         }
       ],
       "shadow": [
