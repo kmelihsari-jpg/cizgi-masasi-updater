@@ -38,7 +38,27 @@ jobs:
           mkdir -p out
           cp seed/data.json out/seed-data-before-cdn.json
       - name: Apply verified additions only
-        run: python scripts/update_nba_cdn.py --site seed --days 7 --apply --report out/nba-cdn-apply-report.json
+        shell: bash
+        run: |
+          set -uo pipefail
+          # 29 Kasim 2026: cdn.nba.com GitHub runner IP'lerine 403 veriyor. CDN basarisizsa
+          # ayni seed/data.json uzerinde eski ESPN yontemi yedek olarak calisir.
+          if python scripts/update_nba_cdn.py --site seed --days 7 --apply --report out/nba-cdn-apply-report.json; then
+            echo 'KAYNAK: NBA CDN'
+          else
+            echo '::warning::NBA CDN okunamadi (403?). ESPN yedegine geciliyor.'
+            git checkout -- seed/data.json
+            python scripts/test_updater.py || exit 1
+            cp seed/data.json /tmp/cizgi-onceki-data.json
+            python scripts/update_nba_stats.py --site seed --days 7 --limit 160 | tee /tmp/cizgi-updater.log
+            test "${PIPESTATUS[0]}" -eq 0 || { echo 'HATA: ESPN yedegi de basarisiz; seed degismedi.'; exit 1; }
+            if grep -E 'ERROR |Insufficient roster match|Missing two verified team scores' /tmp/cizgi-updater.log; then
+              echo 'HATA: ESPN yedeginde eksik mac verisi; commit yapilmayacak.'
+              git checkout -- seed/data.json
+              exit 1
+            fi
+            echo 'KAYNAK: ESPN yedegi'
+          fi
       - name: Mac takvimini (slate) NBA fiksturunden yenile
         run: python scripts/slate_guncelle.py --data seed/data.json
       - name: Validate resulting JSON and patch
