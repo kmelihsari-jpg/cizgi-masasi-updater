@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-11-30T19:16:06.319183+00:00",
+  "generatedAt": "2026-11-30T20:15:57.132445+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -5049,6 +5049,44 @@
           "est": false,
           "why": "merdiven",
           "need": null
+        },
+        {
+          "id": 1629680,
+          "name": "Matisse Thybulle",
+          "team": "LAL",
+          "opp": "HOU",
+          "pos": "SG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.53,
+          "ev": 0.081,
+          "rk": 3,
+          "mu": 2.7,
+          "model": 0.759,
+          "est": false,
+          "tag": "saglam",
+          "pm": 0.706,
+          "capturedAt": "2026-11-30T20:15:57.132445+00:00"
+        },
+        {
+          "id": 1630559,
+          "name": "Austin Reaves",
+          "team": "LAL",
+          "opp": "HOU",
+          "pos": "SG",
+          "mk": "PTS",
+          "line": 20.5,
+          "n": 21,
+          "odd": 1.54,
+          "ev": 0.003,
+          "rk": 10,
+          "mu": 24.3,
+          "model": 0.686,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.651,
+          "capturedAt": "2026-11-30T20:15:57.132445+00:00"
         }
       ],
       "picks": [
@@ -5146,6 +5184,44 @@
           "tag": "secim",
           "pm": 0.59,
           "capturedAt": "2026-11-30T17:16:25.296528+00:00"
+        },
+        {
+          "id": 1629680,
+          "name": "Matisse Thybulle",
+          "team": "LAL",
+          "opp": "HOU",
+          "pos": "SG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.53,
+          "ev": 0.081,
+          "rk": 3,
+          "mu": 2.7,
+          "model": 0.759,
+          "est": false,
+          "tag": "saglam",
+          "pm": 0.706,
+          "capturedAt": "2026-11-30T20:15:57.132445+00:00"
+        },
+        {
+          "id": 1630559,
+          "name": "Austin Reaves",
+          "team": "LAL",
+          "opp": "HOU",
+          "pos": "SG",
+          "mk": "PTS",
+          "line": 20.5,
+          "n": 21,
+          "odd": 1.54,
+          "ev": 0.003,
+          "rk": 10,
+          "mu": 24.3,
+          "model": 0.686,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.651,
+          "capturedAt": "2026-11-30T20:15:57.132445+00:00"
         }
       ],
       "shadow": [
