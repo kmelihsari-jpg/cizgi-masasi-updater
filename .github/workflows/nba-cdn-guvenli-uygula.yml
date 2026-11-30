@@ -57,6 +57,8 @@ jobs:
               git checkout -- seed/data.json
               exit 1
             fi
+            # Eslesmeyen tek oyuncu yuzunden eksik kalan YENI mac(lar) atlanir; kalanlar yazilir.
+            python scripts/drop_partial_games.py /tmp/cizgi-onceki-data.json seed/data.json
             echo 'KAYNAK: ESPN yedegi'
           fi
       - name: Mac takvimini (slate) NBA fiksturunden yenile

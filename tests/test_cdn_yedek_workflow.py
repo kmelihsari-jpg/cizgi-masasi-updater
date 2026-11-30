@@ -40,6 +40,11 @@ class CdnYedek(unittest.TestCase):
         self.assertIn('git checkout -- seed/data.json', run)
         self.assertEqual(len(re.findall(r'exit 1', run)), 3)
 
+    def test_eksik_mac_atlanir(self):
+        run = self.apply['run']
+        self.assertIn('drop_partial_games.py /tmp/cizgi-onceki-data.json seed/data.json', run)
+        self.assertLess(run.index('Insufficient roster match'), run.index('drop_partial_games.py'))
+
     def test_commit_adimi_yalniz_data_json(self):
         commit = next(s for s in self.steps if s['name'] == 'Commit verified seed updates')
         self.assertIn('git add -- seed/data.json', commit['run'])
