@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-01T16:16:43.570442+00:00",
+  "generatedAt": "2026-12-01T18:18:15.681518+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -5864,6 +5864,25 @@
           "tag": "secim",
           "pm": 0.677,
           "capturedAt": "2026-12-01T15:16:47.498655+00:00"
+        },
+        {
+          "id": 203507,
+          "name": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "opp": "ATL",
+          "pos": "PF",
+          "mk": "REB",
+          "line": 12.5,
+          "n": 13,
+          "odd": 1.7,
+          "ev": 0.01,
+          "rk": 4,
+          "mu": 14.1,
+          "model": 0.627,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.594,
+          "capturedAt": "2026-12-01T18:18:15.681518+00:00"
         }
       ],
       "picks": [
@@ -5904,6 +5923,25 @@
           "tag": "secim",
           "pm": 0.677,
           "capturedAt": "2026-12-01T15:16:47.498655+00:00"
+        },
+        {
+          "id": 203507,
+          "name": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "opp": "ATL",
+          "pos": "PF",
+          "mk": "REB",
+          "line": 12.5,
+          "n": 13,
+          "odd": 1.7,
+          "ev": 0.01,
+          "rk": 4,
+          "mu": 14.1,
+          "model": 0.627,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.594,
+          "capturedAt": "2026-12-01T18:18:15.681518+00:00"
         }
       ],
       "shadow": [
