@@ -251,6 +251,9 @@ jobs:
           print('Yayina hazir toplam dosya:', len([x for x in folder.rglob('*') if x.is_file()]))
           PY
 
+      - name: Eski statik sakatlik listesini temizle (canli NBA/ESPN esas)
+        run: python3 scripts/injuries_temizle.py public/injuries.json
+
       - name: Canli sakatlik butonlarini siteye uygula
         shell: bash
         run: |
