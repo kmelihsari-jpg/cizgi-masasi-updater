@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-01T13:16:00.559171+00:00",
+  "generatedAt": "2026-12-01T14:16:38.184315+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -5970,6 +5970,24 @@
           "rk": 5,
           "mu": 17.6,
           "model": 0.632,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630578,
+          "name": "Alperen Sengun",
+          "team": "HOU",
+          "opp": "TOR",
+          "pos": "C",
+          "mk": "PTS",
+          "line": 19.5,
+          "n": 20,
+          "odd": 1.44,
+          "ev": -0.076,
+          "rk": 12,
+          "mu": 23.1,
+          "model": 0.661,
           "est": false,
           "why": "merdiven",
           "need": null
