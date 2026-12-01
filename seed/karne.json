@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-01T18:18:15.681518+00:00",
+  "generatedAt": "2026-12-01T19:18:23.839449+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -5883,6 +5883,25 @@
           "tag": "secim",
           "pm": 0.594,
           "capturedAt": "2026-12-01T18:18:15.681518+00:00"
+        },
+        {
+          "id": 1628969,
+          "name": "Mikal Bridges",
+          "team": "NYK",
+          "opp": "CHI",
+          "pos": "SG",
+          "mk": "REB",
+          "line": 4.5,
+          "n": 5,
+          "odd": 1.85,
+          "ev": 0.12,
+          "rk": 2,
+          "mu": 5.8,
+          "model": 0.655,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.605,
+          "capturedAt": "2026-12-01T19:18:23.839449+00:00"
         }
       ],
       "picks": [
@@ -5942,6 +5961,25 @@
           "tag": "secim",
           "pm": 0.594,
           "capturedAt": "2026-12-01T18:18:15.681518+00:00"
+        },
+        {
+          "id": 1628969,
+          "name": "Mikal Bridges",
+          "team": "NYK",
+          "opp": "CHI",
+          "pos": "SG",
+          "mk": "REB",
+          "line": 4.5,
+          "n": 5,
+          "odd": 1.85,
+          "ev": 0.12,
+          "rk": 2,
+          "mu": 5.8,
+          "model": 0.655,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.605,
+          "capturedAt": "2026-12-01T19:18:23.839449+00:00"
         }
       ],
       "shadow": [
