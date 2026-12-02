@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-02T15:16:26.261916+00:00",
+  "generatedAt": "2026-12-02T16:16:04.352106+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -6785,6 +6785,42 @@
           "rk": 10,
           "mu": 3.4,
           "model": 0.663,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1627742,
+          "name": "Brandon Ingram",
+          "team": "LAC",
+          "opp": "MIN",
+          "pos": "SF",
+          "mk": "REB",
+          "line": 5.5,
+          "n": 6,
+          "odd": 1.77,
+          "ev": -0.072,
+          "rk": 16,
+          "mu": 5.9,
+          "model": 0.541,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629060,
+          "name": "Rui Hachimura",
+          "team": "LAC",
+          "opp": "MIN",
+          "pos": "SF",
+          "mk": "REB",
+          "line": 5.5,
+          "n": 6,
+          "odd": 1.57,
+          "ev": -0.073,
+          "rk": 16,
+          "mu": 6.6,
+          "model": 0.608,
           "est": false,
           "why": "merdiven",
           "need": null
