@@ -20,11 +20,14 @@ function renderChanges(day,picks,others){const el=$('h-chg');LM=new Set();if(!da
   const fell=(others||[]).filter(c=>c.why==='value'&&was.has(c.p.id+'|'+c.mk));
   el.innerHTML=gone.length||LM.size||fell.length?`<div class="warnline chg"><b>⚡ Son dakika:</b> ${gone.length?`Listeden çıkanlar: ${gone.map(x=>`${esc(x.name)} ${MK[x.mk]?.label||x.mk} (${esc(why(x))})`).join(', ')}.`:''} ${fell.length?`Kasa'dan Kâğıt üstüne düşenler: ${fell.map(c=>`${esc(c.p.name)} ${MK[c.mk].label} (iddaa oranında değer yok)`).join(', ')}.`:''} ${LM.size?`${LM.size} yeni öneri eklendi, kartlarda işaretli: ${shown.filter(x=>LM.has(k(x))).map(x=>`${esc(x.name)} ${MK[x.mk]?.label||x.mk}`).join(', ')}.`:''}</div>`:''}
 // DVP altı açılır bölüm: o takıma karşı bu sezon aynı pozisyondaki (posOf, DVP ile aynı 5'li pozisyon) İLK 5'te başlayan oyuncuların son 5 maçı (20+ dk), kartın bahis türüne göre. Veri byP (data.json), ek veri çekimi yok.
+// Resmi ilk 5 pozisyonlari (NBA günlük ilk 5, seed/positions.json): {g:{tarih:{pid:'PF'}},p:{pid:pos}}. Yüklenince görünüm yenilenir.
+var CM_POSG=null;
+(function(){try{fetch('positions.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.g){CM_POSG=j;try{if(typeof refreshView==='function')refreshView()}catch(e){}}}).catch(function(){})}catch(e){}})();
 function dvpRows(opp,pos,mk){const out=[];
-  for(const id in byP){const p=P[id];if(!p||posOf(id)!==pos)continue;
+  for(const id in byP){const p=P[id];if(!p)continue;
     const all=byP[id].filter(x=>x.min>0);if(!all.length)continue;
     const avg=sum(all,x=>val(x,mk))/all.length;
-    for(const g of all){if(g.o!==opp||!g.start||g.min<20)continue;const v=val(g,mk);if(!isFinite(v)||!isFinite(avg))continue;out.push({d:g.d,ds:g.ds,name:p.name,t:g.t,min:g.min,v,avg,df:v-avg})}}
+    for(const g of all){if(g.o!==opp||!g.start||g.min<20)continue;const dm=CM_POSG&&CM_POSG.g&&CM_POSG.g[g.ds],gp=dm?dm[id]:posOf(id);if(gp!==pos)continue;const v=val(g,mk);if(!isFinite(v)||!isFinite(avg))continue;out.push({d:g.d,ds:g.ds,name:p.name,t:g.t,min:g.min,v,avg,df:v-avg})}}
   out.sort((a,b)=>b.d-a.d||b.v-a.v);return out.slice(0,5)}
 function dvpName(n){const a=String(n).trim().split(/\s+/);return a.length<2?a[0]:a[0][0]+'. '+a.slice(1).join(' ')}
 function dvpDrill(c){const mk=c.mk,pos=c.po,rows=dvpRows(c.opp,pos,mk),n=rows.length;

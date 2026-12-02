@@ -373,7 +373,8 @@ jobs:
           import json, shutil
           from pathlib import Path
           checks = (('dvp.json', lambda o: len(o.get('t', {})) == 30),
-                    ('teamrankings.json', lambda o: len(o.get('s', {})) >= 140))
+                    ('teamrankings.json', lambda o: len(o.get('s', {})) >= 140),
+                    ('positions.json', lambda o: len(o.get('g', {})) >= 20 and len(o.get('p', {})) >= 100))
           for name, check in checks:
               src, dst = Path('seed') / name, Path('public') / name
               if not src.exists():
