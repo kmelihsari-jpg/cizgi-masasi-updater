@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-02T16:16:04.352106+00:00",
+  "generatedAt": "2026-12-02T19:16:41.517649+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -6436,6 +6436,25 @@
           "tag": "secim",
           "pm": 0.625,
           "capturedAt": "2026-12-02T14:16:29.266988+00:00"
+        },
+        {
+          "id": 1629627,
+          "name": "Zion Williamson",
+          "team": "NOP",
+          "opp": "LAL",
+          "pos": "SF",
+          "mk": "PTS",
+          "line": 22.5,
+          "n": 23,
+          "odd": 1.6,
+          "ev": 0.038,
+          "rk": 15,
+          "mu": 25.7,
+          "model": 0.69,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.648,
+          "capturedAt": "2026-12-02T19:16:41.517649+00:00"
         }
       ],
       "picks": [
@@ -6552,6 +6571,25 @@
           "tag": "secim",
           "pm": 0.625,
           "capturedAt": "2026-12-02T14:16:29.266988+00:00"
+        },
+        {
+          "id": 1629627,
+          "name": "Zion Williamson",
+          "team": "NOP",
+          "opp": "LAL",
+          "pos": "SF",
+          "mk": "PTS",
+          "line": 22.5,
+          "n": 23,
+          "odd": 1.6,
+          "ev": 0.038,
+          "rk": 15,
+          "mu": 25.7,
+          "model": 0.69,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.648,
+          "capturedAt": "2026-12-02T19:16:41.517649+00:00"
         }
       ],
       "shadow": [
