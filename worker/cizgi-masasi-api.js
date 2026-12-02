@@ -25,6 +25,34 @@ async function cdnProxy(request, env) {
     'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Upstream-Status': String(up.status) } });
 }
 
+// ESPN roster -> oyuncu pozisyonlari (PG/SG/SF/PF/C/G/F). Sadece takim kisaltmasi kabul edilir; sifre gerekmez.
+const ESPN_TEAMS = new Set(['atl','bos','bkn','cha','chi','cle','dal','den','det','gs','hou','ind','lac','lal','mem','mia','mil','min','no','ny','okc','orl','phi','phx','por','sac','sa','tor','utah','wsh']);
+async function espnRoster(request) {
+  const t = (new URL(request.url).searchParams.get('t') || '').toLowerCase();
+  if (!ESPN_TEAMS.has(t)) return json({ success: false, error: 'Takim kisaltmasi gecersiz' }, 400);
+  const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/${t}/roster`, { headers: { Accept: 'application/json' } });
+  if (!r.ok) return json({ success: false, upstream_status: r.status }, 502);
+  const d = await r.json();
+  let list = Array.isArray(d.athletes) ? d.athletes : [];
+  if (list.length && list[0] && Array.isArray(list[0].items)) list = list.flatMap(g => g.items || []);
+  const players = list.map(a => ({ n: a.fullName || a.displayName || '', p: a.position?.abbreviation || null, id: a.id || null }));
+  return json({ success: true, team: t, count: players.length, players });
+}
+
+// NBA gunluk ilk 5 (PG/SG/SF/PF/C) dosyasi: stats.nba.com bulut IP'lerini engelleyebilir; once bu yol ile denenir.
+async function dailyLineups(request) {
+  const d = new URL(request.url).searchParams.get('d') || '';
+  if (!/^20\d{6}$/.test(d)) return json({ success: false, error: 'd=YYYYMMDD olmali' }, 400);
+  try {
+    const r = await fetch(`https://stats.nba.com/js/data/leaders/00_daily_lineups_${d}.json`, {
+      headers: { ...CDN_HEADERS, Origin: 'https://www.nba.com' }, signal: AbortSignal.timeout(9000) });
+    if (!r.ok) return json({ success: false, upstream_status: r.status }, 502);
+    return new Response(r.body, { status: 200, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+  } catch (e) {
+    return json({ success: false, error: String(e?.message || e) }, 502);
+  }
+}
+
 async function cdnTest() {
   const up = await fetchCdn('staticData/scheduleLeagueV2_1.json');
   try { await up.body?.cancel(); } catch (_e) { /* govde okunmadi */ }
@@ -441,6 +469,8 @@ export default {
       }
       if (path === '/api/cdn') return await cdnProxy(request, env);
       if (path === '/api/test-cdn') return await cdnTest();
+      if (path === '/api/espn-roster') return await espnRoster(request);
+      if (path === '/api/lineups') return await dailyLineups(request);
       if (path === '/api/test-nba') {
         const page = await fetch('https://official.nba.com/nba-injury-report-2026-27-season/');
         const html = await page.text();

@@ -19,20 +19,20 @@ function renderChanges(day,picks,others){const el=$('h-chg');LM=new Set();if(!da
   const doc=REAL.find(x=>x.date===day),was=new Set(day>=MILAT?(doc?.picks||[]).map(k).concat((doc?.shadow||[]).filter(x=>x.fell).map(k)):[]);
   const fell=(others||[]).filter(c=>c.why==='value'&&was.has(c.p.id+'|'+c.mk));
   el.innerHTML=gone.length||LM.size||fell.length?`<div class="warnline chg"><b>⚡ Son dakika:</b> ${gone.length?`Listeden çıkanlar: ${gone.map(x=>`${esc(x.name)} ${MK[x.mk]?.label||x.mk} (${esc(why(x))})`).join(', ')}.`:''} ${fell.length?`Kasa'dan Kâğıt üstüne düşenler: ${fell.map(c=>`${esc(c.p.name)} ${MK[c.mk].label} (iddaa oranında değer yok)`).join(', ')}.`:''} ${LM.size?`${LM.size} yeni öneri eklendi, kartlarda işaretli: ${shown.filter(x=>LM.has(k(x))).map(x=>`${esc(x.name)} ${MK[x.mk]?.label||x.mk}`).join(', ')}.`:''}</div>`:''}
-// DVP altı açılır bölüm: o takıma karşı bu sezon aynı pozisyondaki (posOf, DVP ile aynı 5'li pozisyon) oyuncuların son 8 maçı (20+ dk), kartın bahis türüne göre. Veri byP (data.json), ek veri çekimi yok.
+// DVP altı açılır bölüm: o takıma karşı bu sezon aynı pozisyondaki (posOf, DVP ile aynı 5'li pozisyon) İLK 5'te başlayan oyuncuların son 5 maçı (20+ dk), kartın bahis türüne göre. Veri byP (data.json), ek veri çekimi yok.
 function dvpRows(opp,pos,mk){const out=[];
   for(const id in byP){const p=P[id];if(!p||posOf(id)!==pos)continue;
     const all=byP[id].filter(x=>x.min>0);if(!all.length)continue;
     const avg=sum(all,x=>val(x,mk))/all.length;
-    for(const g of all){if(g.o!==opp||g.min<20)continue;const v=val(g,mk);if(!isFinite(v)||!isFinite(avg))continue;out.push({d:g.d,ds:g.ds,name:p.name,t:g.t,v,avg,df:v-avg})}}
-  out.sort((a,b)=>b.d-a.d||b.v-a.v);return out.slice(0,8)}
+    for(const g of all){if(g.o!==opp||!g.start||g.min<20)continue;const v=val(g,mk);if(!isFinite(v)||!isFinite(avg))continue;out.push({d:g.d,ds:g.ds,name:p.name,t:g.t,min:g.min,v,avg,df:v-avg})}}
+  out.sort((a,b)=>b.d-a.d||b.v-a.v);return out.slice(0,5)}
 function dvpName(n){const a=String(n).trim().split(/\s+/);return a.length<2?a[0]:a[0][0]+'. '+a.slice(1).join(' ')}
 function dvpDrill(c){const mk=c.mk,pos=c.po,rows=dvpRows(c.opp,pos,mk),n=rows.length;
-  if(!n)return `<details class="dvd"><summary>Son 8 ${esc(pos)} <span class="dvd-ar">▾</span></summary><div class="dvd-sum">${esc(c.opp)}'a karşı bu sezon 20+ dk oynayan ${esc(pos)} kaydı yok.</div></details>`;
+  if(!n)return `<details class="dvd"><summary>İlk 5'teki son 5 ${esc(pos)} <span class="dvd-ar">▾</span></summary><div class="dvd-sum">${esc(c.opp)}'a karşı bu sezon ilk 5'te başlayıp 20+ dk oynayan ${esc(pos)} kaydı yok.</div></details>`;
   const m=rows.reduce((s,r)=>s+r.df,0)/n,up=rows.filter(r=>r.df>0).length,LOC=['0\'da','1\'inde','2\'sinde','3\'ünde','4\'ünde','5\'inde','6\'sında','7\'sinde','8\'inde'];
   const sgn=x=>(x>0?'+':x<0?'-':'')+fmt(Math.abs(x)),cl=x=>x>0.0499?'up':x<-0.0499?'dn':'';
-  const body=rows.map(r=>`<div class="dvd-r"><span class="dvd-d">${r.ds.slice(5).replace('-','/')}</span><span class="dvd-n">${esc(dvpName(r.name))} · ${esc(r.t)}</span><b>${fmt(r.v,0)}</b><span class="dvd-a">${fmt(r.avg)}</span><em class="${cl(r.df)}">${sgn(r.df)}</em></div>`).join('');
-  return `<details class="dvd"><summary>Son ${n} ${esc(pos)} <span class="dvd-ar">▾</span></summary><div class="dvd-hd"><span></span><span>${esc(c.opp)} karşısında</span><span>${MK[mk].label}</span><span>Ort.</span><span>Fark</span></div>${body}<div class="dvd-sum">Ortalamalarının ortalama <b class="${cl(m)}">${m>=0?'+':'-'}${fmt(Math.abs(m))}</b> ${m>=0?'üstünde':'altında'} oynadılar (${n} maçın ${LOC[up]} üstünde)</div></details>`}
+  const body=rows.map(r=>`<div class="dvd-r"><span class="dvd-d">${r.ds.slice(5).replace('-','/')}</span><span class="dvd-n">${esc(dvpName(r.name))} · ${esc(r.t)} · ${Math.round(r.min)} dk</span><b>${fmt(r.v,0)}</b><span class="dvd-a">${fmt(r.avg)}</span><em class="${cl(r.df)}">${sgn(r.df)}</em></div>`).join('');
+  return `<details class="dvd"><summary>İlk 5'teki son ${n} ${esc(pos)} <span class="dvd-ar">▾</span></summary><div class="dvd-hd"><span></span><span>${esc(c.opp)} karşısında</span><span>${MK[mk].label}</span><span>Ort.</span><span>Fark</span></div>${body}<div class="dvd-sum">Ortalamalarının ortalama <b class="${cl(m)}">${m>=0?'+':'-'}${fmt(Math.abs(m))}</b> ${m>=0?'üstünde':'altında'} oynadılar (${n} maçın ${LOC[up]} üstünde)</div></details>`}
 function pickCard(c,tri,oneWhy){const bet=c.il?c.il.n+'+':c.ml?(c.line+.5)+'+':'~'+c.line,ev=c.il&&c.a?(c.ev??c.a.ev):null,lm=LM.has(c.p.id+'|'+c.mk);
   const who=`<td><div class="bw">${pav(c.p,'pav-s')}<div><b>${esc(c.p.name)}</b><small>${c.p.team} ${c.g.home===c.p.team?'vs':'@'} ${c.opp}, ${tm(c.g.ts)}${lm?' <span class="rtag lm">⚡</span>':''}${c.tag==='saglam'?' <span class="rtag sag">Sağlam</span>':''}${c.ri?.b2b?' <span class="rtag b2b">B2B</span>':''}${c.inj?` <span class="st ${c.inj[0]}">${c.inj[0]}</span>`:''}</small></div></div></td><td class="bb">${MK[c.mk].label} ${bet}</td>`;
   const add=`<td class="n"><span class="badd" role="button" tabindex="0" aria-label="Kupona ekle" data-add="${c.p.id}|${c.mk}|${c.line}|over|${c.il?c.il.odd:''}">+</span></td>`;

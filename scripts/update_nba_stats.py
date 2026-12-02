@@ -114,7 +114,7 @@ def players_from_summary(summary, roster_by_name_team):
     box=summary.get('boxscore',{})
     scores=get_team_scores(summary)
     if len(scores)!=2: return [],'Missing two verified team scores'
-    output=[]; examined=0; missing=0
+    output=[]; examined=0; missing=0; missing_names=[]
     for team in box.get('players',[]):
         abb=team_abbr(team.get('team',{}).get('abbreviation'))
         if abb not in scores: continue
@@ -134,7 +134,7 @@ def players_from_summary(summary, roster_by_name_team):
                 # No arbitrary ESPN athlete IDs: only trusted exact full-name + team mapping.
                 pid=roster_by_name_team.get((norm(name),abb))
                 if not pid:
-                    missing+=1;continue
+                    missing+=1;missing_names.append(f'{name} ({abb})');continue
                 vals.update(pid=pid,t=abb,o=opp,home=int(home),win=int(score>other_score),
                             margin=int(score-other_score),start=int(bool(row.get('starter'))))
                 output.append(vals)
@@ -142,7 +142,7 @@ def players_from_summary(summary, roster_by_name_team):
     by_team={t:sum(1 for p in output if p['t']==t) for t in scores}
     if len(output)<8 or examined<12 or len(output)/examined<0.55 or any(n<4 for n in by_team.values()):
         return [],f'Insufficient roster match: {len(output)}/{examined} athletes; team matches {by_team}'
-    return output,f'matched {len(output)}/{examined}; unmatched {missing}'
+    return output,f'matched {len(output)}/{examined}; unmatched {missing}'+(' ['+', '.join(missing_names)+']' if missing_names else '')
 
 
 def rotation_trends(data):
