@@ -9,6 +9,8 @@ from datetime import date, datetime, timedelta
 import json
 import re
 import time
+import os
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -21,12 +23,26 @@ HEADERS = {
 }
 
 
+def make_request(path):
+    """CDN_PROXY_URL ve CDN_PROXY_TOKEN ikisi de doluysa istek Cloudflare Worker uzerinden gider
+    (GitHub runner IP'lerine cdn.nba.com 403 veriyor). Bos ise dogrudan CDN."""
+    proxy = os.environ.get('CDN_PROXY_URL', '').strip()
+    token = os.environ.get('CDN_PROXY_TOKEN', '').strip()
+    if proxy and token:
+        if not proxy.startswith('https://'):
+            raise ValueError('CDN_PROXY_URL https olmali')
+        return Request(proxy + '?p=' + quote(path, safe='/'),
+                       headers={'User-Agent': HEADERS['User-Agent'], 'Accept': 'application/json',
+                                'Authorization': 'Bearer ' + token})
+    return Request(BASE + path, headers=HEADERS)
+
+
 def fetch_json(path, attempts=3, timeout=18):
     if not re.fullmatch(r'[A-Za-z0-9_./-]+', path) or '..' in path:
         raise ValueError('Invalid CDN path')
     for i in range(attempts):
         try:
-            req = Request(BASE + path, headers=HEADERS)
+            req = make_request(path)
             with urlopen(req, timeout=timeout) as r:
                 result = json.load(r)
             if not isinstance(result, dict):

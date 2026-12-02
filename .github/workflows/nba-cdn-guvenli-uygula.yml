@@ -39,6 +39,9 @@ jobs:
           cp seed/data.json out/seed-data-before-cdn.json
       - name: Apply verified additions only
         shell: bash
+        env:
+          CDN_PROXY_URL: https://cizgi-masasi-api.k-melihsari.workers.dev/api/cdn
+          CDN_PROXY_TOKEN: ${{ secrets.NBA_IMPORT_TOKEN }}
         run: |
           set -uo pipefail
           # 29 Kasim 2026: cdn.nba.com GitHub runner IP'lerine 403 veriyor. CDN basarisizsa
@@ -62,6 +65,9 @@ jobs:
             echo 'KAYNAK: ESPN yedegi'
           fi
       - name: Mac takvimini (slate) NBA fiksturunden yenile
+        env:
+          CDN_PROXY_URL: https://cizgi-masasi-api.k-melihsari.workers.dev/api/cdn
+          CDN_PROXY_TOKEN: ${{ secrets.NBA_IMPORT_TOKEN }}
         run: python scripts/slate_guncelle.py --data seed/data.json
       - name: Validate resulting JSON and patch
         run: |

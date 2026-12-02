@@ -3,6 +3,34 @@ const ESPN_URL = 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/i
 const cors = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type' };
 const json = (data, status = 200) => Response.json(data, { status, headers: cors });
 
+// cdn.nba.com GitHub runner IP'lerine 403 veriyor; GitHub bu Worker uzerinden okur. Yalniz iki yol izinli, Bearer sart.
+const CDN_PATH_RE = /^(staticData\/scheduleLeagueV2_1\.json|liveData\/boxscore\/boxscore_002\d{7}\.json)$/;
+const CDN_HEADERS = {
+  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0',
+  'Accept': 'application/json, text/plain, */*',
+  'Referer': 'https://www.nba.com/',
+  'Accept-Language': 'en-US,en;q=0.5'
+};
+const fetchCdn = p => fetch('https://cdn.nba.com/static/json/' + p, { headers: CDN_HEADERS });
+
+async function cdnProxy(request, env) {
+  const authorization = request.headers.get('Authorization') || '';
+  if (!env.NBA_IMPORT_TOKEN || authorization !== `Bearer ${env.NBA_IMPORT_TOKEN}`) {
+    return json({ success: false, error: 'Unauthorized' }, 401);
+  }
+  const p = new URL(request.url).searchParams.get('p') || '';
+  if (!CDN_PATH_RE.test(p)) return json({ success: false, error: 'Path not allowed' }, 400);
+  const up = await fetchCdn(p);
+  return new Response(up.body, { status: up.status, headers: {
+    'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Upstream-Status': String(up.status) } });
+}
+
+async function cdnTest() {
+  const up = await fetchCdn('staticData/scheduleLeagueV2_1.json');
+  try { await up.body?.cancel(); } catch (_e) { /* govde okunmadi */ }
+  return json({ success: up.ok, upstream_status: up.status });
+}
+
 async function getEspn() {
   const response = await fetch(ESPN_URL, { headers: { Accept: 'application/json' } });
   if (!response.ok) throw new Error('ESPN HTTP ' + response.status);
@@ -411,6 +439,8 @@ export default {
         const players = await getEspn();
         return json({ success: true, count: players.length, sample: players.slice(0, 5) });
       }
+      if (path === '/api/cdn') return await cdnProxy(request, env);
+      if (path === '/api/test-cdn') return await cdnTest();
       if (path === '/api/test-nba') {
         const page = await fetch('https://official.nba.com/nba-injury-report-2026-27-season/');
         const html = await page.text();
