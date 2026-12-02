@@ -191,7 +191,7 @@ def snapshot(args):
             page.goto(args.site,wait_until='domcontentloaded',timeout=45000)
             # Veri modelinin ardindan sakatlik snapshot'inin da yuklenmesini bekle.
             # Sakatlik: sayfanin kullandigi Worker verisi (window.CMREMOTE) yuklenmeden ve Worker 3 saatten eskiyse fail closed.
-            page.wait_for_function("typeof D!=='undefined' && D && D.players && typeof pickSplit==='function' && typeof IDDRAW!=='undefined' && IDDRAW && IDDRAW.rows && IDDRAW.rows.length > 0 && typeof window.CMREMOTE!=='undefined' && window.CMREMOTE && (window.CMREMOTE.espn || (window.CMREMOTE.list && Object.keys(window.CMREMOTE.list).length>0))", timeout=45000)
+            page.wait_for_function("typeof D!=='undefined' && D && D.players && typeof pickSplit==='function' && typeof IDDRAW!=='undefined' && IDDRAW && IDDRAW.rows && IDDRAW.rows.length > 0 && typeof window.CMREMOTE!=='undefined' && window.CMREMOTE && (window.CMREMOTE.espn || (window.CMREMOTE.list && Object.keys(window.CMREMOTE.list).length>0)) && (typeof CM_POS_READY==='undefined' || CM_POS_READY===true)", timeout=45000)
             result=page.evaluate('''() => {
               const now=Date.now(), out=[];
               // Gecenin bitimine kadar: 3 gunluk takvim degil, yalnizca yakin 16 saat.

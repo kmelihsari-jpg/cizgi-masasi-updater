@@ -21,8 +21,23 @@ function renderChanges(day,picks,others){const el=$('h-chg');LM=new Set();if(!da
   el.innerHTML=gone.length||LM.size||fell.length?`<div class="warnline chg"><b>⚡ Son dakika:</b> ${gone.length?`Listeden çıkanlar: ${gone.map(x=>`${esc(x.name)} ${MK[x.mk]?.label||x.mk} (${esc(why(x))})`).join(', ')}.`:''} ${fell.length?`Kasa'dan Kâğıt üstüne düşenler: ${fell.map(c=>`${esc(c.p.name)} ${MK[c.mk].label} (iddaa oranında değer yok)`).join(', ')}.`:''} ${LM.size?`${LM.size} yeni öneri eklendi, kartlarda işaretli: ${shown.filter(x=>LM.has(k(x))).map(x=>`${esc(x.name)} ${MK[x.mk]?.label||x.mk}`).join(', ')}.`:''}</div>`:''}
 // DVP altı açılır bölüm: o takıma karşı bu sezon aynı pozisyondaki (posOf, DVP ile aynı 5'li pozisyon) İLK 5'te başlayan oyuncuların son 5 maçı (20+ dk), kartın bahis türüne göre. Veri byP (data.json), ek veri çekimi yok.
 // Resmi ilk 5 pozisyonlari (NBA günlük ilk 5, seed/positions.json): {g:{tarih:{pid:'PF'}},p:{pid:pos}}. Yüklenince görünüm yenilenir.
-var CM_POSG=null;
-(function(){try{fetch('positions.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.g){CM_POSG=j;try{if(typeof refreshView==='function')refreshView()}catch(e){}}}).catch(function(){})}catch(e){}})();
+var CM_POSG=null,CM_POSMAP=null,CM_POS_READY=false;
+// posOf: oyuncunun son 10 ilk 5 başlangıcındaki resmi NBA pozisyonu (en az 3 başlangıç); yoksa eski tahmin (guessPos) ve elle seçim korunur.
+// CM_POS_READY yalnız positions.json başarıyla yüklenince true olur: karne snapshot'ı bunu bekler, yüklenemezse karneye yazmadan durur.
+(function(){
+  const base=posOf;
+  posOf=function(id){if(posOv[id])return posOv[id];const m=CM_POSMAP&&CM_POSMAP[id];return m||base(id)};
+  function build(j){const dates=Object.keys(j.g).sort(),h={},m={};
+    for(const d of dates)for(const id in j.g[d])(h[id]=h[id]||[]).push(j.g[d][id]);
+    for(const id in h){const a=h[id];if(a.length<3)continue;const l=a.slice(-10),c={};l.forEach(function(x){c[x]=(c[x]||0)+1});
+      let best=null;for(const k in c){if(best===null||c[k]>c[best]||(c[k]===c[best]&&l.lastIndexOf(k)>l.lastIndexOf(best)))best=k}
+      if(['PG','SG','SF','PF','C'].indexOf(best)>=0)m[id]=best}
+    return m}
+  try{fetch('positions.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+    if(!j||!j.g)return;CM_POSG=j;CM_POSMAP=build(j);CM_POS_READY=true;
+    try{if(typeof clearModelCache==='function')clearModelCache();if(typeof refreshView==='function')refreshView()}catch(e){console.error(e)}
+  }).catch(function(){})}catch(e){}
+})();
 function dvpRows(opp,pos,mk){const out=[];
   for(const id in byP){const p=P[id];if(!p)continue;
     const all=byP[id].filter(x=>x.min>0);if(!all.length)continue;
