@@ -400,6 +400,13 @@ jobs:
           python3 tests/test_takim_patch.py
           python3 scripts/takim_yokken_patch.py --site public
 
+      - name: Takim sekmesi ilk 5 - son mac ve NBA pozisyonu V1
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tests/test_takim_ilk5.py
+          python3 scripts/takim_ilk5_patch.py --site public
+
       - name: iPhone PWA Kupon ust guvenli alan V1
         shell: bash
         run: |
