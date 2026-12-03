@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-03T14:16:03.378594+00:00",
+  "generatedAt": "2026-12-03T16:02:22.166895+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -7102,6 +7102,42 @@
           "rk": 7,
           "mu": 1.9,
           "model": 0.509,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1641731,
+          "name": "Bilal Coulibaly",
+          "team": "WAS",
+          "opp": "MIA",
+          "pos": "SF",
+          "mk": "REB",
+          "line": 4.5,
+          "n": 5,
+          "odd": 2.31,
+          "ev": -0.0,
+          "rk": 4,
+          "mu": 4.4,
+          "model": 0.456,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 201950,
+          "name": "Jrue Holiday",
+          "team": "POR",
+          "opp": "UTA",
+          "pos": "PG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.98,
+          "ev": -0.035,
+          "rk": 4,
+          "mu": 1.7,
+          "model": 0.508,
           "est": false,
           "why": "merdiven",
           "need": null
