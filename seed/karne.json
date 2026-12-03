@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-03T16:02:22.166895+00:00",
+  "generatedAt": "2026-12-03T17:16:01.474547+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -7138,6 +7138,24 @@
           "rk": 4,
           "mu": 1.7,
           "model": 0.508,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629027,
+          "name": "Trae Young",
+          "team": "WAS",
+          "opp": "MIA",
+          "pos": "PG",
+          "mk": "AST",
+          "line": 8.5,
+          "n": 9,
+          "odd": 1.74,
+          "ev": -0.078,
+          "rk": 12,
+          "mu": 9.1,
+          "model": 0.545,
           "est": false,
           "why": "merdiven",
           "need": null
