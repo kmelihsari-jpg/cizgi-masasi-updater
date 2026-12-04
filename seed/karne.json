@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-04T13:15:58.897999+00:00",
+  "generatedAt": "2026-12-04T15:16:34.150136+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -7277,9 +7277,48 @@
           "est": false,
           "why": "merdiven",
           "need": null
+        },
+        {
+          "id": 1630577,
+          "name": "Julian Champagnie",
+          "team": "SAS",
+          "opp": "DAL",
+          "pos": "PF",
+          "mk": "PTS",
+          "line": 9.5,
+          "n": 10,
+          "odd": 1.58,
+          "ev": 0.011,
+          "rk": 1,
+          "mu": 13.6,
+          "model": 0.676,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.64,
+          "capturedAt": "2026-12-04T15:16:34.150136+00:00"
         }
       ],
-      "picks": [],
+      "picks": [
+        {
+          "id": 1630577,
+          "name": "Julian Champagnie",
+          "team": "SAS",
+          "opp": "DAL",
+          "pos": "PF",
+          "mk": "PTS",
+          "line": 9.5,
+          "n": 10,
+          "odd": 1.58,
+          "ev": 0.011,
+          "rk": 1,
+          "mu": 13.6,
+          "model": 0.676,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.64,
+          "capturedAt": "2026-12-04T15:16:34.150136+00:00"
+        }
+      ],
       "shadow": [
         {
           "id": 1630598,
@@ -7313,6 +7352,42 @@
           "rk": 17,
           "mu": 6.5,
           "model": 0.663,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630230,
+          "name": "Naji Marshall",
+          "team": "DAL",
+          "opp": "SAS",
+          "pos": "SF",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 2.17,
+          "ev": 0.043,
+          "rk": 9,
+          "mu": 1.7,
+          "model": 0.512,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629640,
+          "name": "Keldon Johnson",
+          "team": "SAS",
+          "opp": "DAL",
+          "pos": "SF",
+          "mk": "REB",
+          "line": 5.5,
+          "n": 6,
+          "odd": 2.38,
+          "ev": 0.023,
+          "rk": 4,
+          "mu": 5.4,
+          "model": 0.455,
           "est": false,
           "why": "merdiven",
           "need": null
