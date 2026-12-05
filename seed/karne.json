@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-05T08:05:40.653352+00:00",
+  "generatedAt": "2026-12-05T13:15:58.810392+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -7407,6 +7407,92 @@
         0,
         5
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "saved": "2026-12-05T13:15:58.810392+00:00",
+      "first": [
+        {
+          "id": 1629130,
+          "name": "Duncan Robinson",
+          "team": "DET",
+          "opp": "BOS",
+          "pos": "PF",
+          "mk": "3PM",
+          "line": 3.5,
+          "n": 4,
+          "odd": 2.32,
+          "ev": 0.028,
+          "rk": 10,
+          "mu": 3.5,
+          "model": 0.47,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629674,
+          "name": "Neemias Queta",
+          "team": "BOS",
+          "opp": "DET",
+          "pos": "C",
+          "mk": "REB",
+          "line": 8.5,
+          "n": 9,
+          "odd": 2.22,
+          "ev": -0.024,
+          "rk": 7,
+          "mu": 8.6,
+          "model": 0.46,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        }
+      ],
+      "picks": [],
+      "shadow": [
+        {
+          "id": 1629130,
+          "name": "Duncan Robinson",
+          "team": "DET",
+          "opp": "BOS",
+          "pos": "PF",
+          "mk": "3PM",
+          "line": 3.5,
+          "n": 4,
+          "odd": 2.32,
+          "ev": 0.028,
+          "rk": 10,
+          "mu": 3.5,
+          "model": 0.47,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629674,
+          "name": "Neemias Queta",
+          "team": "BOS",
+          "opp": "DET",
+          "pos": "C",
+          "mk": "REB",
+          "line": 8.5,
+          "n": 9,
+          "odd": 2.22,
+          "ev": -0.024,
+          "rk": 7,
+          "mu": 8.6,
+          "model": 0.46,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        }
+      ],
+      "injPicks": [],
+      "dataUpdated": "2026-12-05T07:35:47.088725+00:00",
+      "oddsUpdated": "2026-12-05T13:05:37Z",
+      "source": "github-actions-headless",
+      "locked": true
     }
   ]
 }
