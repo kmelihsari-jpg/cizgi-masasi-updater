@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-05T13:15:58.810392+00:00",
+  "generatedAt": "2026-12-05T14:01:01.054969+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -7483,6 +7483,24 @@
           "rk": 7,
           "mu": 8.6,
           "model": 0.46,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629674,
+          "name": "Neemias Queta",
+          "team": "BOS",
+          "opp": "DET",
+          "pos": "C",
+          "mk": "PTS",
+          "line": 9.5,
+          "n": 10,
+          "odd": 1.62,
+          "ev": -0.074,
+          "rk": 20,
+          "mu": 11,
+          "model": 0.59,
           "est": false,
           "why": "merdiven",
           "need": null
