@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-06T13:17:06.739364+00:00",
+  "generatedAt": "2026-12-06T14:16:03.921158+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -8162,6 +8162,24 @@
           "rk": 10,
           "mu": 18.4,
           "model": 0.639,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630532,
+          "name": "Franz Wagner",
+          "team": "ORL",
+          "opp": "CLE",
+          "pos": "PF",
+          "mk": "AST",
+          "line": 6.5,
+          "n": 7,
+          "odd": 1.57,
+          "ev": -0.011,
+          "rk": 8,
+          "mu": 8.1,
+          "model": 0.661,
           "est": false,
           "why": "merdiven",
           "need": null
