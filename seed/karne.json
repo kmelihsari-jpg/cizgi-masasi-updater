@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-06T14:16:03.921158+00:00",
+  "generatedAt": "2026-12-06T15:16:26.497740+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -8180,6 +8180,42 @@
           "rk": 8,
           "mu": 8.1,
           "model": 0.661,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1631128,
+          "name": "Christian Braun",
+          "team": "DEN",
+          "opp": "SAC",
+          "pos": "SG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 2.18,
+          "ev": 0.113,
+          "rk": 15,
+          "mu": 1.9,
+          "model": 0.552,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1627734,
+          "name": "Domantas Sabonis",
+          "team": "SAC",
+          "opp": "DEN",
+          "pos": "C",
+          "mk": "REB",
+          "line": 13.5,
+          "n": 14,
+          "odd": 2.24,
+          "ev": -0.035,
+          "rk": 5,
+          "mu": 13.3,
+          "model": 0.45,
           "est": false,
           "why": "merdiven",
           "need": null
