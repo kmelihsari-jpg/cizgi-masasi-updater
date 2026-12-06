@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-06T15:16:26.497740+00:00",
+  "generatedAt": "2026-12-06T19:15:59.274652+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -7850,6 +7850,25 @@
           "est": false,
           "why": "merdiven",
           "need": null
+        },
+        {
+          "id": 1627739,
+          "name": "Kris Dunn",
+          "team": "LAC",
+          "opp": "MIN",
+          "pos": "SG",
+          "mk": "REB",
+          "line": 3.5,
+          "n": 4,
+          "odd": 1.71,
+          "ev": 0.004,
+          "rk": 5,
+          "mu": 4.3,
+          "model": 0.619,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.587,
+          "capturedAt": "2026-12-06T19:15:59.274652+00:00"
         }
       ],
       "picks": [
@@ -7947,6 +7966,25 @@
           "tag": "secim",
           "pm": 0.621,
           "capturedAt": "2026-12-06T13:17:06.739364+00:00"
+        },
+        {
+          "id": 1627739,
+          "name": "Kris Dunn",
+          "team": "LAC",
+          "opp": "MIN",
+          "pos": "SG",
+          "mk": "REB",
+          "line": 3.5,
+          "n": 4,
+          "odd": 1.71,
+          "ev": 0.004,
+          "rk": 5,
+          "mu": 4.3,
+          "model": 0.619,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.587,
+          "capturedAt": "2026-12-06T19:15:59.274652+00:00"
         }
       ],
       "shadow": [
