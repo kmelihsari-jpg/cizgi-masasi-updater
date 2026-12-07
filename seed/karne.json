@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-07T16:15:58.210381+00:00",
+  "generatedAt": "2026-12-07T17:19:57.476958+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -8385,6 +8385,25 @@
           "est": false,
           "why": "merdiven",
           "need": null
+        },
+        {
+          "id": 1630558,
+          "name": "Davion Mitchell",
+          "team": "MIA",
+          "opp": "IND",
+          "pos": "PG",
+          "mk": "PTS",
+          "line": 14.5,
+          "n": 15,
+          "odd": 1.58,
+          "ev": 0.003,
+          "rk": 19,
+          "mu": 16.8,
+          "model": 0.669,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.635,
+          "capturedAt": "2026-12-07T17:19:57.476958+00:00"
         }
       ],
       "picks": [
@@ -8425,6 +8444,25 @@
           "tag": "saglam",
           "pm": 0.708,
           "capturedAt": "2026-12-07T13:15:57.708149+00:00"
+        },
+        {
+          "id": 1630558,
+          "name": "Davion Mitchell",
+          "team": "MIA",
+          "opp": "IND",
+          "pos": "PG",
+          "mk": "PTS",
+          "line": 14.5,
+          "n": 15,
+          "odd": 1.58,
+          "ev": 0.003,
+          "rk": 19,
+          "mu": 16.8,
+          "model": 0.669,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.635,
+          "capturedAt": "2026-12-07T17:19:57.476958+00:00"
         }
       ],
       "shadow": [
