@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-08T13:16:35.555475+00:00",
+  "generatedAt": "2026-12-08T18:16:15.490395+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -8764,6 +8764,24 @@
           "rk": 3,
           "mu": 9.5,
           "model": 0.58,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1641705,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "opp": "MEM",
+          "pos": "C",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.98,
+          "ev": -0.045,
+          "rk": 8,
+          "mu": 1.7,
+          "model": 0.501,
           "est": false,
           "why": "merdiven",
           "need": null
