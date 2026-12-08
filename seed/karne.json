@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-08T20:15:59.004386+00:00",
+  "generatedAt": "2026-12-08T21:16:00.846993+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -8800,6 +8800,24 @@
           "rk": 9,
           "mu": 1.8,
           "model": 0.517,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630700,
+          "name": "Dyson Daniels",
+          "team": "ATL",
+          "opp": "BOS",
+          "pos": "SF",
+          "mk": "AST",
+          "line": 5.5,
+          "n": 6,
+          "odd": 1.54,
+          "ev": -0.049,
+          "rk": 2,
+          "mu": 6.7,
+          "model": 0.641,
           "est": false,
           "why": "merdiven",
           "need": null
