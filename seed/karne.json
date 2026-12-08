@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-08T18:16:15.490395+00:00",
+  "generatedAt": "2026-12-08T20:15:59.004386+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -8782,6 +8782,24 @@
           "rk": 8,
           "mu": 1.7,
           "model": 0.501,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630170,
+          "name": "Devin Vassell",
+          "team": "SAS",
+          "opp": "MEM",
+          "pos": "PF",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.88,
+          "ev": -0.061,
+          "rk": 9,
+          "mu": 1.8,
+          "model": 0.517,
           "est": false,
           "why": "merdiven",
           "need": null
