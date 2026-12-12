@@ -24,6 +24,30 @@ function Run-Git([string[]]$Arguments) {
     if ($LASTEXITCODE -ne 0) { throw "Git komutu basarisiz: $($Arguments -join ' ')" }
 }
 
+# GitHub dali ilerlediyse yerel veri commitlerini ustune tasir. Veri disi yerel commit varsa durur.
+function Sync-Main {
+    Run-Git @('fetch','origin','main')
+    $other = @(& git -C $RepoDir diff --name-only 'origin/main...HEAD' | Where-Object { $_ -notmatch '^seed/(tracking-local|periods)\.json$' })
+    if ($LASTEXITCODE -ne 0) { throw 'Git fark kontrolu basarisiz.' }
+    if ($other.Count -gt 0) { throw "Depoda gonderilmemis veri disi commit var: $($other -join ', ')" }
+    & git -C $RepoDir rebase --autostash origin/main
+    if ($LASTEXITCODE -ne 0) {
+        & git -C $RepoDir rebase --abort
+        throw 'Git rebase cakisti; elle kontrol gerekiyor.'
+    }
+}
+
+function Push-Main {
+    for ($try = 1; $try -le 4; $try++) {
+        & git -C $RepoDir push origin main
+        if ($LASTEXITCODE -eq 0) { return }
+        Write-Host "Push reddedildi (deneme $try/4); GitHub dali aliniyor..."
+        Start-Sleep -Seconds (3 * $try)
+        Sync-Main
+    }
+    throw 'Git push 4 denemede basarisiz.'
+}
+
 if (-not (Test-Path -LiteralPath $OriginalScript -PathType Leaf)) { throw "guncelle.ps1 yok: $OriginalScript" }
 if (-not (Test-Path -LiteralPath (Join-Path $RepoDir '.git'))) { throw "Git deposu yok: $RepoDir" }
 $OriginalScript = (Resolve-Path -LiteralPath $OriginalScript).Path
@@ -40,7 +64,7 @@ if (-not $TestOnly) {
     if ($LASTEXITCODE -ne 0 -or $branch -ne 'main') { throw 'Git deposunun main dalinda oldugundan emin olun.' }
     $dirty = @(& git -C $RepoDir status --porcelain --untracked-files=no | Where-Object { $_ -notmatch 'seed/(tracking-local|periods)\.json$' })
     if ($dirty.Count -gt 0) { throw 'Depoda baska kaydedilmemis degisiklik var. GitHub gonderimi durduruldu.' }
-    Run-Git @('pull','--ff-only','origin','main')
+    Sync-Main
 }
 
 Write-Host '[1/5] Eski guncelle.ps1 calisiyor...'
@@ -84,9 +108,15 @@ Run-Git @('add','--','seed/tracking-local.json')
 if ($periodsReady) { Run-Git @('add','--','seed/periods.json') }
 & git -C $RepoDir diff --cached --quiet --exit-code
 $diffResult = $LASTEXITCODE
-if ($diffResult -eq 0) { Write-Host 'Yeni tracking/periyot degisikligi yok; gonderim gerekmiyor.'; exit 0 }
+if ($diffResult -eq 0) {
+    # Onceki calismadan gonderilmemis veri commiti kaldiysa simdi gonder.
+    $ahead = (& git -C $RepoDir rev-list --count origin/main..HEAD).Trim()
+    if ($ahead -ne '0') { Push-Main; Write-Host 'Bekleyen veri commiti gonderildi.' }
+    else { Write-Host 'Yeni tracking/periyot degisikligi yok; gonderim gerekmiyor.' }
+    exit 0
+}
 if ($diffResult -ne 1) { throw 'Git degisiklik kontrolu basarisiz.' }
 Run-Git @('-c','user.name=Cizgi Masasi Tracking','-c','user.email=cizgi-masasi-tracking@users.noreply.github.com','commit','-m','data: import local NBA tracking cache and periods')
 Write-Host '[5/5] Github a aktariliyor...'
-Run-Git @('push','origin','main')
+Push-Main
 Write-Host 'BASARILI: Tracking verisi GitHub a gonderildi. Birlesme workflow ve 20:05 yayini otomatik calisir.'

@@ -502,6 +502,9 @@ jobs:
           print('HIZLANDIRMA V1 HAZIR')
           PY_HIZLANDIRMA
 
+      - name: Eski Safari uyumu (lookbehind, Array.at)
+        run: python3 scripts/eski_safari_kur.py --site public
+
       - name: Son guncellemeler ve veri zamanlarini siteye ekle
         shell: bash
         run: python3 scripts/site_update_status.py --site public --seed seed

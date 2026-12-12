@@ -107,6 +107,5 @@
       el.hidden=false;
     }catch(e){console.error(e)}
   };
-
-  load();
+  // Arsiv buyuk: yalniz oyuncu kartinda barem gecmisi ilk istendiginde iner (renderBHist icindeki load).
 })();
