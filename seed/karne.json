@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-13T14:16:16.568128+00:00",
+  "generatedAt": "2026-12-13T15:16:28.468055+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -9348,6 +9348,24 @@
           "rk": 28,
           "mu": 14.3,
           "model": 0.665,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629627,
+          "name": "Zion Williamson",
+          "team": "NOP",
+          "opp": "SAC",
+          "pos": "PF",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.99,
+          "ev": 0.046,
+          "rk": 3,
+          "mu": 1.9,
+          "model": 0.56,
           "est": false,
           "why": "merdiven",
           "need": null
