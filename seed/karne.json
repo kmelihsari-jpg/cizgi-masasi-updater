@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-14T15:16:37.336377+00:00",
+  "generatedAt": "2026-12-14T19:16:13.899982+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -9636,6 +9636,25 @@
           "tag": "saglam",
           "pm": 0.716,
           "capturedAt": "2026-12-14T15:16:37.336377+00:00"
+        },
+        {
+          "id": 1630193,
+          "name": "Immanuel Quickley",
+          "team": "TOR",
+          "opp": "CHA",
+          "pos": "PG",
+          "mk": "AST",
+          "line": 6.5,
+          "n": 7,
+          "odd": 1.44,
+          "ev": 0.07,
+          "rk": 14,
+          "mu": 9.6,
+          "model": 0.797,
+          "est": false,
+          "tag": "saglam",
+          "pm": 0.743,
+          "capturedAt": "2026-12-14T19:16:13.899982+00:00"
         }
       ],
       "picks": [
@@ -9695,6 +9714,25 @@
           "tag": "saglam",
           "pm": 0.716,
           "capturedAt": "2026-12-14T15:16:37.336377+00:00"
+        },
+        {
+          "id": 1630193,
+          "name": "Immanuel Quickley",
+          "team": "TOR",
+          "opp": "CHA",
+          "pos": "PG",
+          "mk": "AST",
+          "line": 6.5,
+          "n": 7,
+          "odd": 1.44,
+          "ev": 0.07,
+          "rk": 14,
+          "mu": 9.6,
+          "model": 0.797,
+          "est": false,
+          "tag": "saglam",
+          "pm": 0.743,
+          "capturedAt": "2026-12-14T19:16:13.899982+00:00"
         }
       ],
       "shadow": [
