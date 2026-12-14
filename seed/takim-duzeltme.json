@@ -1,7 +1,23 @@
 {
   "aciklama": "Takas edilip yeni takiminda HENUZ oynamamis oyuncular. Oyuncu 'tarih'ten sonra mac oynayinca son mac takimi esas alinir; kayit zararsiz kalir. scripts/takim_guncelle.py okur.",
   "oyuncular": {
-    "1630530": {"ad": "Trey Murphy III", "t": "BKN", "tarih": "2026-12-13", "kaynak": "NBA resmi sakatlik raporu 13 Aralik"},
-    "1629673": {"ad": "Jordan Poole", "t": "BKN", "tarih": "2026-12-13", "kaynak": "NBA resmi sakatlik raporu 13 Aralik"}
+    "1630530": {
+      "ad": "Trey Murphy III",
+      "t": "BKN",
+      "tarih": "2026-12-13",
+      "kaynak": "NBA resmi sakatlik raporu 13 Aralik"
+    },
+    "1629673": {
+      "ad": "Jordan Poole",
+      "t": "BKN",
+      "tarih": "2026-12-13",
+      "kaynak": "NBA resmi sakatlik raporu 13 Aralik"
+    },
+    "1629008": {
+      "ad": "Michael Porter Jr.",
+      "t": "NOP",
+      "tarih": "2026-12-13",
+      "kaynak": "Melih: Jalen Green takasiyla New Orleans'a gitti"
+    }
   }
 }
