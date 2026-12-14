@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-14T14:16:38.854474+00:00",
+  "generatedAt": "2026-12-14T15:16:37.336377+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -9617,6 +9617,25 @@
           "tag": "secim",
           "pm": 0.676,
           "capturedAt": "2026-12-14T14:16:38.854474+00:00"
+        },
+        {
+          "id": 1642846,
+          "name": "Ace Bailey",
+          "team": "UTA",
+          "opp": "MIN",
+          "pos": "PF",
+          "mk": "PTS",
+          "line": 9.5,
+          "n": 10,
+          "odd": 1.46,
+          "ev": 0.045,
+          "rk": 14,
+          "mu": 14.1,
+          "model": 0.762,
+          "est": false,
+          "tag": "saglam",
+          "pm": 0.716,
+          "capturedAt": "2026-12-14T15:16:37.336377+00:00"
         }
       ],
       "picks": [
@@ -9657,6 +9676,25 @@
           "tag": "secim",
           "pm": 0.676,
           "capturedAt": "2026-12-14T14:16:38.854474+00:00"
+        },
+        {
+          "id": 1642846,
+          "name": "Ace Bailey",
+          "team": "UTA",
+          "opp": "MIN",
+          "pos": "PF",
+          "mk": "PTS",
+          "line": 9.5,
+          "n": 10,
+          "odd": 1.46,
+          "ev": 0.045,
+          "rk": 14,
+          "mu": 14.1,
+          "model": 0.762,
+          "est": false,
+          "tag": "saglam",
+          "pm": 0.716,
+          "capturedAt": "2026-12-14T15:16:37.336377+00:00"
         }
       ],
       "shadow": [
@@ -9908,6 +9946,24 @@
           "rk": 6,
           "mu": 7.1,
           "model": 0.566,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1631222,
+          "name": "Jake LaRavia",
+          "team": "LAL",
+          "opp": "NOP",
+          "pos": "PF",
+          "mk": "REB",
+          "line": 5.5,
+          "n": 6,
+          "odd": 2.22,
+          "ev": -0.006,
+          "rk": 2,
+          "mu": 5.7,
+          "model": 0.471,
           "est": false,
           "why": "merdiven",
           "need": null
