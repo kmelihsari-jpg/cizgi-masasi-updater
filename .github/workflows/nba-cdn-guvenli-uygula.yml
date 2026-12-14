@@ -64,6 +64,8 @@ jobs:
             python scripts/drop_partial_games.py /tmp/cizgi-onceki-data.json seed/data.json
             echo 'KAYNAK: ESPN yedegi'
           fi
+      - name: Takas sonrasi oyuncu takimlarini guncelle
+        run: python scripts/takim_guncelle.py --data seed/data.json --duzeltme seed/takim-duzeltme.json
       - name: Mac takvimini (slate) NBA fiksturunden yenile
         env:
           CDN_PROXY_URL: https://cizgi-masasi-api.k-melihsari.workers.dev/api/cdn

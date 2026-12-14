@@ -134,6 +134,9 @@ def players_from_summary(summary, roster_by_name_team):
                 # No arbitrary ESPN athlete IDs: only trusted exact full-name + team mapping.
                 pid=roster_by_name_team.get((norm(name),abb))
                 if not pid:
+                    # Takas: ayni tam isimde TEK oyuncu varsa takimdan bagimsiz kabul et (14 Aralik 2026).
+                    pid=roster_by_name_team.get(('*',norm(name)))
+                if not pid:
                     missing+=1;missing_names.append(f'{name} ({abb})');continue
                 vals.update(pid=pid,t=abb,o=opp,home=int(home),win=int(score>other_score),
                             margin=int(score-other_score),start=int(bool(row.get('starter'))))
@@ -175,6 +178,11 @@ def update_data(data, dates_to_get, getter, limit=8):
     teams=data['teams'];ti={t:i for i,t in enumerate(teams)}
     idx={(r[ci['pid']],data['dates'][r[ci['d']]],teams[r[ci['t']]]) for r in data['rows']}
     roster={(norm(n),t):pid for pid,n,t,*other in data['players']}
+    say={}
+    for pid,n,*_ in data['players']:
+        say.setdefault(norm(n),[]).append(pid)
+    for k,v in say.items():
+        if len(v)==1: roster[('*',k)]=v[0]
     events=[]
     for day in dates_to_get:
         board=getter(BASE+'/scoreboard?dates='+day.strftime('%Y%m%d')+'&limit=50')

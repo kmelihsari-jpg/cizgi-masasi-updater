@@ -34,6 +34,7 @@ ALIASES = {
  'cj mccollum':'c j mccollum',
  'og anunoby':'o g anunoby',
  'jaren jackson':'jaren jackson jr',
+ 'alexandre sarr':'alex sarr',
 }
 PLAYER_RE = re.compile(r'^(.+?)\s+(\d{1,3})\+$')
 
