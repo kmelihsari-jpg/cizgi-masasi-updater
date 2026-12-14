@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-13T20:16:01.673134+00:00",
+  "generatedAt": "2026-12-14T08:05:37.567642+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -9406,7 +9406,31 @@
       "dataUpdated": "2026-12-13T07:35:44.603995+00:00",
       "oddsUpdated": "2026-12-13T13:05:53Z",
       "source": "github-actions-headless",
-      "locked": true
+      "locked": true,
+      "early": [
+        16,
+        11
+      ],
+      "searly": [
+        0,
+        null,
+        4,
+        9,
+        "dnp",
+        19,
+        26,
+        18,
+        null,
+        0,
+        3,
+        0,
+        9,
+        14,
+        null
+      ],
+      "iearly": [
+        3
+      ]
     }
   ]
 }
