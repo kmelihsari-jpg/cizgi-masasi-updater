@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-15T15:16:25.345805+00:00",
+  "generatedAt": "2026-12-15T17:16:02.391518+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -10188,6 +10188,24 @@
           "rk": 1,
           "mu": 3,
           "model": 0.586,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1631128,
+          "name": "Christian Braun",
+          "team": "DEN",
+          "opp": "POR",
+          "pos": "SG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.99,
+          "ev": -0.059,
+          "rk": 5,
+          "mu": 1.6,
+          "model": 0.49,
           "est": false,
           "why": "merdiven",
           "need": null
