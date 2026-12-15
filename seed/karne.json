@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-15T08:05:43.658798+00:00",
+  "generatedAt": "2026-12-15T14:15:52.869035+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -10035,6 +10035,133 @@
         8,
         8
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "saved": "2026-12-15T14:15:52.869035+00:00",
+      "first": [
+        {
+          "id": 1641705,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "opp": "CLE",
+          "pos": "C",
+          "mk": "PTS",
+          "line": 34.5,
+          "n": 35,
+          "odd": 1.78,
+          "ev": 0.038,
+          "rk": 5,
+          "mu": 38.8,
+          "model": 0.62,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.583,
+          "capturedAt": "2026-12-15T14:15:52.869035+00:00"
+        },
+        {
+          "id": 1642264,
+          "name": "Stephon Castle",
+          "team": "SAS",
+          "opp": "CLE",
+          "pos": "SG",
+          "mk": "PTS",
+          "line": 17.5,
+          "n": 18,
+          "odd": 1.53,
+          "ev": 0.003,
+          "rk": 4,
+          "mu": 21.7,
+          "model": 0.691,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.655,
+          "capturedAt": "2026-12-15T14:15:52.869035+00:00"
+        },
+        {
+          "id": 1630170,
+          "name": "Devin Vassell",
+          "team": "SAS",
+          "opp": "CLE",
+          "pos": "SF",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.88,
+          "ev": 0.002,
+          "rk": 27,
+          "mu": 1.9,
+          "model": 0.562,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        }
+      ],
+      "picks": [
+        {
+          "id": 1641705,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "opp": "CLE",
+          "pos": "C",
+          "mk": "PTS",
+          "line": 34.5,
+          "n": 35,
+          "odd": 1.78,
+          "ev": 0.038,
+          "rk": 5,
+          "mu": 38.8,
+          "model": 0.62,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.583,
+          "capturedAt": "2026-12-15T14:15:52.869035+00:00"
+        },
+        {
+          "id": 1642264,
+          "name": "Stephon Castle",
+          "team": "SAS",
+          "opp": "CLE",
+          "pos": "SG",
+          "mk": "PTS",
+          "line": 17.5,
+          "n": 18,
+          "odd": 1.53,
+          "ev": 0.003,
+          "rk": 4,
+          "mu": 21.7,
+          "model": 0.691,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.655,
+          "capturedAt": "2026-12-15T14:15:52.869035+00:00"
+        }
+      ],
+      "shadow": [
+        {
+          "id": 1630170,
+          "name": "Devin Vassell",
+          "team": "SAS",
+          "opp": "CLE",
+          "pos": "SF",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.88,
+          "ev": 0.002,
+          "rk": 27,
+          "mu": 1.9,
+          "model": 0.562,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        }
+      ],
+      "injPicks": [],
+      "dataUpdated": "2026-12-15T07:36:03.638562+00:00",
+      "oddsUpdated": "2026-12-15T14:05:40Z",
+      "source": "github-actions-headless",
+      "locked": true
     }
   ]
 }
