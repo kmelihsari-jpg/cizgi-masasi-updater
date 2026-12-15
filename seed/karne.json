@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-15T14:15:52.869035+00:00",
+  "generatedAt": "2026-12-15T15:16:25.345805+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -10152,6 +10152,42 @@
           "rk": 27,
           "mu": 1.9,
           "model": 0.562,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1642264,
+          "name": "Stephon Castle",
+          "team": "SAS",
+          "opp": "CLE",
+          "pos": "SG",
+          "mk": "PTS",
+          "line": 21.5,
+          "n": 22,
+          "odd": 2.26,
+          "ev": 0.016,
+          "rk": 4,
+          "mu": 21.7,
+          "model": 0.476,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1641705,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "opp": "CLE",
+          "pos": "C",
+          "mk": "3PM",
+          "line": 2.5,
+          "n": 3,
+          "odd": 1.82,
+          "ev": 0.01,
+          "rk": 1,
+          "mu": 3,
+          "model": 0.586,
           "est": false,
           "why": "merdiven",
           "need": null
