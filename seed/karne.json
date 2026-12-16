@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-16T14:16:34.775435+00:00",
+  "generatedAt": "2026-12-16T18:16:31.780562+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -10836,7 +10836,38 @@
           "need": null
         }
       ],
-      "injPicks": [],
+      "injPicks": [
+        {
+          "id": 1628997,
+          "name": "Caleb Martin",
+          "team": "DAL",
+          "opp": "BKN",
+          "pos": "SF",
+          "mk": "AST",
+          "line": 3.5,
+          "n": 4,
+          "odd": 1.94,
+          "ev": 0.127,
+          "rk": 5,
+          "mu": 4.4,
+          "model": 0.63,
+          "pm": 0.581,
+          "tag": "inj",
+          "news": {
+            "id": 1629023,
+            "name": "P.J. Washington",
+            "from": "D",
+            "to": "OUT",
+            "at": 1797444999176
+          },
+          "oddAt": "2026-12-16T18:16:39.176Z",
+          "gt": 1797467400000,
+          "f": 1.3,
+          "wn": 20,
+          "est": false,
+          "capturedAt": "2026-12-16T18:16:31.780562+00:00"
+        }
+      ],
       "dataUpdated": "2026-12-16T07:35:46.533005+00:00",
       "oddsUpdated": "2026-12-16T13:05:45Z",
       "source": "github-actions-headless",
