@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-17T15:16:07.426532+00:00",
+  "generatedAt": "2026-12-17T16:17:08.761058+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11135,6 +11135,24 @@
           "rk": 3,
           "mu": 3.6,
           "model": 0.46,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1642843,
+          "name": "Cooper Flagg",
+          "team": "DAL",
+          "opp": "PHI",
+          "pos": "SG",
+          "mk": "REB",
+          "line": 6.5,
+          "n": 7,
+          "odd": 1.52,
+          "ev": -0.063,
+          "rk": 1,
+          "mu": 7.6,
+          "model": 0.638,
           "est": false,
           "why": "merdiven",
           "need": null
