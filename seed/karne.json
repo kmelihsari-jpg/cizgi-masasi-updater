@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-17T14:30:57.464538+00:00",
+  "generatedAt": "2026-12-17T15:16:07.426532+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11117,6 +11117,24 @@
           "rk": 5,
           "mu": 4.1,
           "model": 0.585,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630168,
+          "name": "Onyeka Okongwu",
+          "team": "ATL",
+          "opp": "DEN",
+          "pos": "C",
+          "mk": "AST",
+          "line": 3.5,
+          "n": 4,
+          "odd": 2.26,
+          "ev": -0.011,
+          "rk": 3,
+          "mu": 3.6,
+          "model": 0.46,
           "est": false,
           "why": "merdiven",
           "need": null
