@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-17T16:17:08.761058+00:00",
+  "generatedAt": "2026-12-17T18:15:59.235415+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11153,6 +11153,24 @@
           "rk": 1,
           "mu": 7.6,
           "model": 0.638,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 203484,
+          "name": "Kentavious Caldwell-Pope",
+          "team": "PHI",
+          "opp": "DAL",
+          "pos": "SF",
+          "mk": "3PM",
+          "line": 1.5,
+          "n": 2,
+          "odd": 2.06,
+          "ev": -0.055,
+          "rk": 5,
+          "mu": 1.6,
+          "model": 0.475,
           "est": false,
           "why": "merdiven",
           "need": null
