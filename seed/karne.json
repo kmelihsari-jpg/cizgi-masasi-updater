@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-17T13:15:54.041999+00:00",
+  "generatedAt": "2026-12-17T14:30:57.464538+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11081,6 +11081,42 @@
           "rk": 7,
           "mu": 31.1,
           "model": 0.635,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630168,
+          "name": "Onyeka Okongwu",
+          "team": "ATL",
+          "opp": "DEN",
+          "pos": "C",
+          "mk": "REB",
+          "line": 9.5,
+          "n": 10,
+          "odd": 2.38,
+          "ev": 0.054,
+          "rk": 3,
+          "mu": 9.6,
+          "model": 0.473,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629638,
+          "name": "Nickeil Alexander-Walker",
+          "team": "ATL",
+          "opp": "DEN",
+          "pos": "SG",
+          "mk": "REB",
+          "line": 3.5,
+          "n": 4,
+          "odd": 1.62,
+          "ev": -0.08,
+          "rk": 5,
+          "mu": 4.1,
+          "model": 0.585,
           "est": false,
           "why": "merdiven",
           "need": null
