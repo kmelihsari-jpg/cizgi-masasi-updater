@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-17T18:15:59.235415+00:00",
+  "generatedAt": "2026-12-17T20:16:03.264608+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11171,6 +11171,24 @@
           "rk": 5,
           "mu": 1.6,
           "model": 0.475,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1628997,
+          "name": "Caleb Martin",
+          "team": "DAL",
+          "opp": "PHI",
+          "pos": "SF",
+          "mk": "3PM",
+          "line": 1.5,
+          "n": 2,
+          "odd": 2.02,
+          "ev": -0.038,
+          "rk": 6,
+          "mu": 1.8,
+          "model": 0.496,
           "est": false,
           "why": "merdiven",
           "need": null
