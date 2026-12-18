@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-18T14:15:59.153536+00:00",
+  "generatedAt": "2026-12-18T16:16:03.106013+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11723,6 +11723,24 @@
           "rk": 15,
           "mu": 1.8,
           "model": 0.522,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629637,
+          "name": "Jaxson Hayes",
+          "team": "UTA",
+          "opp": "BOS",
+          "pos": "C",
+          "mk": "REB",
+          "line": 4.5,
+          "n": 5,
+          "odd": 1.48,
+          "ev": -0.018,
+          "rk": 26,
+          "mu": 6.2,
+          "model": 0.696,
           "est": false,
           "why": "merdiven",
           "need": null
