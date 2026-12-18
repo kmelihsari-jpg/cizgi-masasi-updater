@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-18T13:16:02.072281+00:00",
+  "generatedAt": "2026-12-18T14:15:59.153536+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11432,9 +11432,48 @@
           "est": false,
           "why": "merdiven",
           "need": null
+        },
+        {
+          "id": 1643411,
+          "name": "Darius Acuff Jr.",
+          "team": "SAC",
+          "opp": "NOP",
+          "pos": "PG",
+          "mk": "PTS",
+          "line": 25.5,
+          "n": 26,
+          "odd": 1.57,
+          "ev": 0.015,
+          "rk": 1,
+          "mu": 30,
+          "model": 0.683,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.646,
+          "capturedAt": "2026-12-18T14:15:59.153536+00:00"
         }
       ],
-      "picks": [],
+      "picks": [
+        {
+          "id": 1643411,
+          "name": "Darius Acuff Jr.",
+          "team": "SAC",
+          "opp": "NOP",
+          "pos": "PG",
+          "mk": "PTS",
+          "line": 25.5,
+          "n": 26,
+          "odd": 1.57,
+          "ev": 0.015,
+          "rk": 1,
+          "mu": 30,
+          "model": 0.683,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.646,
+          "capturedAt": "2026-12-18T14:15:59.153536+00:00"
+        }
+      ],
       "shadow": [
         {
           "id": 1643509,
@@ -11648,6 +11687,42 @@
           "rk": 4,
           "mu": 2.5,
           "model": 0.44,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630183,
+          "name": "Jaden McDaniels",
+          "team": "MIN",
+          "opp": "LAL",
+          "pos": "SF",
+          "mk": "REB",
+          "line": 6.5,
+          "n": 7,
+          "odd": 1.95,
+          "ev": 0.005,
+          "rk": 22,
+          "mu": 7,
+          "model": 0.543,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1630170,
+          "name": "Devin Vassell",
+          "team": "SAS",
+          "opp": "CHI",
+          "pos": "PF",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.99,
+          "ev": -0.011,
+          "rk": 15,
+          "mu": 1.8,
+          "model": 0.522,
           "est": false,
           "why": "merdiven",
           "need": null
