@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-19T14:16:02.895101+00:00",
+  "generatedAt": "2026-12-19T15:16:06.635207+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11951,6 +11951,42 @@
           "rk": 1,
           "mu": 1.8,
           "model": 0.531,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1631128,
+          "name": "Christian Braun",
+          "team": "DEN",
+          "opp": "LAL",
+          "pos": "SG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 2.1,
+          "ev": -0.042,
+          "rk": 2,
+          "mu": 1.6,
+          "model": 0.475,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1629029,
+          "name": "Luka Dončić",
+          "team": "LAL",
+          "opp": "DEN",
+          "pos": "PG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.72,
+          "ev": -0.06,
+          "rk": 3,
+          "mu": 2,
+          "model": 0.566,
           "est": false,
           "why": "merdiven",
           "need": null
