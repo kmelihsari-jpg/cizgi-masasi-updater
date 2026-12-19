@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-19T15:16:06.635207+00:00",
+  "generatedAt": "2026-12-19T20:16:13.036805+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11895,6 +11895,25 @@
           "tag": "secim",
           "pm": 0.659,
           "capturedAt": "2026-12-19T14:16:02.895101+00:00"
+        },
+        {
+          "id": 1630559,
+          "name": "Austin Reaves",
+          "team": "LAL",
+          "opp": "DEN",
+          "pos": "SG",
+          "mk": "PTS",
+          "line": 25.5,
+          "n": 26,
+          "odd": 1.49,
+          "ev": 0.104,
+          "rk": 11,
+          "mu": 32.3,
+          "model": 0.8,
+          "est": false,
+          "tag": "saglam",
+          "pm": 0.741,
+          "capturedAt": "2026-12-19T20:16:13.036805+00:00"
         }
       ],
       "picks": [
@@ -11916,6 +11935,25 @@
           "tag": "secim",
           "pm": 0.659,
           "capturedAt": "2026-12-19T14:16:02.895101+00:00"
+        },
+        {
+          "id": 1630559,
+          "name": "Austin Reaves",
+          "team": "LAL",
+          "opp": "DEN",
+          "pos": "SG",
+          "mk": "PTS",
+          "line": 25.5,
+          "n": 26,
+          "odd": 1.49,
+          "ev": 0.104,
+          "rk": 11,
+          "mu": 32.3,
+          "model": 0.8,
+          "est": false,
+          "tag": "saglam",
+          "pm": 0.741,
+          "capturedAt": "2026-12-19T20:16:13.036805+00:00"
         }
       ],
       "shadow": [
