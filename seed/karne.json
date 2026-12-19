@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-19T13:15:55.930518+00:00",
+  "generatedAt": "2026-12-19T14:16:02.895101+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -11876,9 +11876,48 @@
           "est": false,
           "why": "merdiven",
           "need": null
+        },
+        {
+          "id": 1642843,
+          "name": "Cooper Flagg",
+          "team": "DAL",
+          "opp": "CHI",
+          "pos": "SG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.54,
+          "ev": 0.015,
+          "rk": 10,
+          "mu": 2.6,
+          "model": 0.697,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.659,
+          "capturedAt": "2026-12-19T14:16:02.895101+00:00"
         }
       ],
-      "picks": [],
+      "picks": [
+        {
+          "id": 1642843,
+          "name": "Cooper Flagg",
+          "team": "DAL",
+          "opp": "CHI",
+          "pos": "SG",
+          "mk": "STL",
+          "line": 1.5,
+          "n": 2,
+          "odd": 1.54,
+          "ev": 0.015,
+          "rk": 10,
+          "mu": 2.6,
+          "model": 0.697,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.659,
+          "capturedAt": "2026-12-19T14:16:02.895101+00:00"
+        }
+      ],
       "shadow": [
         {
           "id": 1630700,
