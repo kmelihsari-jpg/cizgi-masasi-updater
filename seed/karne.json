@@ -1,7 +1,7 @@
 {
   "startDate": "2026-11-21",
   "startBalance": 100,
-  "generatedAt": "2026-12-20T18:16:01.014686+00:00",
+  "generatedAt": "2026-12-20T19:16:00.689616+00:00",
   "docs": [
     {
       "date": "2026-11-21",
@@ -12303,6 +12303,25 @@
           "est": false,
           "why": "merdiven",
           "need": null
+        },
+        {
+          "id": 1641764,
+          "name": "Brandin Podziemski",
+          "team": "GSW",
+          "opp": "MIL",
+          "pos": "SG",
+          "mk": "REB",
+          "line": 5.5,
+          "n": 6,
+          "odd": 1.76,
+          "ev": 0.087,
+          "rk": 4,
+          "mu": 6.7,
+          "model": 0.665,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.618,
+          "capturedAt": "2026-12-20T19:16:00.689616+00:00"
         }
       ],
       "picks": [
@@ -12343,6 +12362,25 @@
           "tag": "secim",
           "pm": 0.649,
           "capturedAt": "2026-12-20T18:16:01.014686+00:00"
+        },
+        {
+          "id": 1641764,
+          "name": "Brandin Podziemski",
+          "team": "GSW",
+          "opp": "MIL",
+          "pos": "SG",
+          "mk": "REB",
+          "line": 5.5,
+          "n": 6,
+          "odd": 1.76,
+          "ev": 0.087,
+          "rk": 4,
+          "mu": 6.7,
+          "model": 0.665,
+          "est": false,
+          "tag": "secim",
+          "pm": 0.618,
+          "capturedAt": "2026-12-20T19:16:00.689616+00:00"
         }
       ],
       "shadow": [
@@ -12558,6 +12596,24 @@
           "rk": 3,
           "mu": 1.9,
           "model": 0.556,
+          "est": false,
+          "why": "merdiven",
+          "need": null
+        },
+        {
+          "id": 1642865,
+          "name": "Yaxel Lendeborg",
+          "team": "GSW",
+          "opp": "MIL",
+          "pos": "SF",
+          "mk": "AST",
+          "line": 5.5,
+          "n": 6,
+          "odd": 1.86,
+          "ev": -0.052,
+          "rk": 4,
+          "mu": 6,
+          "model": 0.529,
           "est": false,
           "why": "merdiven",
           "need": null
